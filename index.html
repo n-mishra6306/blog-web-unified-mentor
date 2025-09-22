@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Insights | Professional Blog</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Tech<span>Insights</span></div>
+                
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for posts...">
+                    <button id="searchButton"><i class="fas fa-search"></i></button>
+                </div>
+                
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+                
+                <nav>
+                    <ul>
+                        <li><a href="#" data-target="hero">Home</a></li>
+                        <li><a href="#" data-target="post1">Technology</a></li>
+                        <li><a href="#" data-target="post2">Development</a></li>
+                        <li><a href="#" data-target="post3">Design</a></li>
+                        <li><a href="#" data-target="footer">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <h1>Exploring the Future of Technology</h1>
+            <p>Insights, trends, and innovations in the world of software development and design</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Search Results -->
+        <div class="search-results" id="searchResults">
+            <h3>Search Results</h3>
+            <div id="searchResultsList"></div>
+        </div>
+        
+        <div class="main-content">
+            <!-- Blog Posts -->
+            <div class="blog-posts">
+                <!-- Post 1 -->
+                <article class="post" id="post1">
+                    <div class="post-img">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Web Development">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span><i class="far fa-calendar"></i> June 15, 2023</span>
+                            <span><i class="far fa-user"></i> John Anderson</span>
+                        </div>
+                        <h2>The Future of Web Development in 2023</h2>
+                        <p class="post-excerpt">
+                            Explore the latest trends and technologies shaping the future of web development. From AI-powered tools to serverless architectures, discover what's next for developers.
+                        </p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                    
+                    <!-- Comments Section -->
+                    <div class="comments">
+                        <h3>Comments (<span class="comment-count">2</span>)</h3>
+                        
+                        <div class="comment-list">
+                            <div class="comment" data-comment-id="1">
+                                <div class="comment-avatar">
+                                    <img src="https://randomuser.me/api/portraits/women/43.jpg" alt="User Avatar">
+                                </div>
+                                <div class="comment-content">
+                                    <div class="comment-meta">
+                                        <span class="comment-author">Sarah Johnson</span>
+                                        <span class="comment-date">June 16, 2023</span>
+                                    </div>
+                                    <p class="comment-text">
+                                        Great insights! I've been experimenting with some of these technologies and they're truly changing how we build for the web.
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="comment" data-comment-id="2">
+                                <div class="comment-avatar">
+                                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User Avatar">
+                                </div>
+                                <div class="comment-content">
+                                    <div class="comment-meta">
+                                        <span class="comment-author">Michael Chen</span>
+                                        <span class="comment-date">June 18, 2023</span>
+                                    </div>
+                                    <p class="comment-text">
+                                        I'd love to see more content about serverless architectures. Could you dive deeper into that topic in a future post?
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="comment-form">
+                            <h4>Leave a Comment</h4>
+                            <form id="commentForm1">
+                                <div class="form-group">
+                                    <label for="name1">Name</label>
+                                    <input type="text" id="name1" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email1">Email</label>
+                                    <input type="email" id="email1" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="comment1">Comment</label>
+                                    <textarea id="comment1" class="form-control" required></textarea>
+                                </div>
+                                <button type="submit" class="submit-btn">Post Comment</button>
+                            </form>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Post 2 -->
+                <article class="post" id="post2">
+                    <div class="post-img">
+                        <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="AI Technology">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span><i class="far fa-calendar"></i> July 3, 2023</span>
+                            <span><i class="far fa-user"></i> Emma Wilson</span>
+                        </div>
+                        <h2>How AI is Transforming Modern Applications</h2>
+                        <p class="post-excerpt">
+                            Artificial Intelligence is no longer a futuristic concept. Discover how AI is being integrated into today's applications and what it means for developers and users alike.
+                        </p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                    
+                    <!-- Comments Section -->
+                    <div class="comments">
+                        <h3>Comments (<span class="comment-count">1</span>)</h3>
+                        
+                        <div class="comment-list">
+                            <div class="comment" data-comment-id="3">
+                                <div class="comment-avatar">
+                                    <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="User Avatar">
+                                </div>
+                                <div class="comment-content">
+                                    <div class="comment-meta">
+                                        <span class="comment-author">David Kim</span>
+                                        <span class="comment-date">July 5, 2023</span>
+                                    </div>
+                                    <p class="comment-text">
+                                        The pace of AI integration is astonishing. We've started implementing AI features in our products and the results are impressive.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="comment-form">
+                            <h4>Leave a Comment</h4>
+                            <form id="commentForm2">
+                                <div class="form-group">
+                                    <label for="name2">Name</label>
+                                    <input type="text" id="name2" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email2">Email</label>
+                                    <input type="email" id="email2" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="comment2">Comment</label>
+                                    <textarea id="comment2" class="form-control" required></textarea>
+                                </div>
+                                <button type="submit" class="submit-btn">Post Comment</button>
+                            </form>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Post 3 -->
+                <article class="post" id="post3">
+                    <div class="post-img">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Mobile Development">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span><i class="far fa-calendar"></i> August 12, 2023</span>
+                            <span><i class="far fa-user"></i> Alex Martinez</span>
+                        </div>
+                        <h2>Cross-Platform Mobile Development: Pros and Cons</h2>
+                        <p class="post-excerpt">
+                            With so many frameworks available, choosing the right approach for mobile development can be challenging. We break down the advantages and limitations of popular cross-platform solutions.
+                        </p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                    
+                    <!-- Comments Section -->
+                    <div class="comments">
+                        <h3>Comments (<span class="comment-count">0</span>)</h3>
+                        
+                        <div class="comment-list">
+                            <!-- No comments yet -->
+                        </div>
+                        
+                        <div class="comment-form">
+                            <h4>Leave a Comment</h4>
+                            <form id="commentForm3">
+                                <div class="form-group">
+                                    <label for="name3">Name</label>
+                                    <input type="text" id="name3" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email3">Email</label>
+                                    <input type="email" id="email3" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="comment3">Comment</label>
+                                    <textarea id="comment3" class="form-control" required></textarea>
+                                </div>
+                                <button type="submit" class="submit-btn">Post Comment</button>
+                            </form>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            
+            <!-- Sidebar -->
+            <div class="sidebar">
+                <div class="sidebar-widget">
+                    <h3>Categories</h3>
+                    <ul class="categories-list">
+                        <li><a href="#">Web Development <span>(12)</span></a></li>
+                        <li><a href="#">Mobile Development <span>(8)</span></a></li>
+                        <li><a href="#">Artificial Intelligence <span>(5)</span></a></li>
+                        <li><a href="#">Cloud Computing <span>(7)</span></a></li>
+                        <li><a href="#">UI/UX Design <span>(9)</span></a></li>
+                    </ul>
+                </div>
+                
+                <div class="sidebar-widget">
+                    <h3>Popular Tags</h3>
+                    <div class="tags">
+                        <a href="#" class="tag">JavaScript</a>
+                        <a href="#" class="tag">React</a>
+                        <a href="#" class="tag">Node.js</a>
+                        <a href="#" class="tag">Python</a>
+                        <a href="#" class="tag">AWS</a>
+                        <a href="#" class="tag">AI</a>
+                        <a href="#" class="tag">Design</a>
+                        <a href="#" class="tag">Responsive</a>
+                    </div>
+                </div>
+                
+                <div class="sidebar-widget">
+                    <h3>Subscribe</h3>
+                    <p>Stay updated with our latest posts</p>
+                    <form id="subscribeForm">
+                        <div class="form-group">
+                            <input type="email" id="subscribeEmail" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <button type="submit" class="submit-btn">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>About TechInsights</h4>
+                    <p>Exploring the latest in technology, development, and design. Sharing knowledge and insights with the developer community.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" data-target="hero">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Categories</a></li>
+                        <li><a href="#" data-target="footer">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 TechInsights. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification -->
+    <div class="notification" id="notification"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
